@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.log
+ea-fields.txt
+runtime-fields.txt
+appinfo.vdf*
